@@ -1,0 +1,104 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+body{
+    background-color: #000;
+    color: #fff;
+}
+
+.hero-section{
+    background: url("https://assets.nflxext.com/ffe/siteui/vlv3/6d16d670-75ae-4fd0-8f99-9443d5cb2f83/bd8c8355-0419-4b18-818c-10b7d82be4b4/IN-en-20230828-popsignuptwoweeks-perspective_alpha_website_small.jpg")
+    no-repeat center center/cover;
+    height:100vh;
+    position: relative;
+}
+
+header{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.logo{
+    width: 150px;
+}
+
+.signin-btn{
+    background-color: #e50914;
+    border: none;
+    padding: 8px 15px;
+    font-size: 16px;
+    color: white;
+    cursor: pointer;
+    border-radius: 3px;
+}
+
+.hero-content{
+    text-align: center;
+    margin-top: 150px;
+    padding: 0 20px;
+}
+
+.hero-content h1{
+    font-size: 3rem;
+    font-weight: bold;
+}
+
+.hero-content p{
+    margin-top: 25px;
+    font-size: 1.1rem;
+}
+
+.email-form{
+    margin-top: 20px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.email-form input{
+    padding: 12px;
+    width: 300px;
+    max-width: 100%;
+    font-size: 1rem;
+    border: none;
+    outline: none;
+}
+
+.email-form button{
+    background-color: #e50914;
+    color: white;
+    font-size: 1rem;
+    border: none;
+    padding: 12px 20px;
+    cursor: pointer;
+}
+
+/* Responsive (Media Queries)*/
+@media (max-width: 768px){
+    .hero-content h1{
+        font-size: 2rem;
+    }
+
+    .hero-content h2{
+        font-size: 1.2rem
+    }
+
+    .email-form{
+        flex-direction: column;
+        align-items: center;
+    }
+
+    .email-form input{
+        width: 90%;
+    }
+
+    .email-form button{
+        width: 90%;
+    }
+}
